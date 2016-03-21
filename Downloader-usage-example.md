@@ -47,7 +47,7 @@ $dl2 = Downloader::beginDownload([
 
 // You can do something in between while the data is being requested and downloaded
 
-// Now when you finally need the requested data you can wait for it to arrive ... or fail.
+// Now when you finally need the requested data.
 // First we need the data of type 2
 print_r(Downloader::endDownload($dl2));
 // Then of type 1
